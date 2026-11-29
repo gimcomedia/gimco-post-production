@@ -9,6 +9,8 @@ Which servers count is in credit_guard.json next to this file:
     the connector's id (mcp__440323b2-...__...), so a service lists both.
   - "spend": tool names that always spend (for servers whose tools are known).
   - "free": tool names that never spend, beyond the lookup words below.
+  - "cli": {"names": [...], "spend": ["generate create", ...]} for a service's command-line tool,
+    checked on Bash and PowerShell calls (the Higgsfield skills spend through the `higgsfield` CLI).
 A tool on a listed server spends unless its name is a lookup (get, list, search, cost, status...).
 If the hook itself fails it lets the call through: it is a reminder, not a lock.
 """
@@ -30,23 +32,55 @@ def load_config():
         return json.load(f)["services"]
 
 
+def cli_spend(command, services):
+    """Bash calls: a service's "cli" block names its command-line tool and the subcommands that spend.
+
+    A spend entry matches when the words after the tool name start with it, unless the next word is a
+    lookup (list, get, status...) or the call only asks for --help. Returns (service, entry) or None.
+    """
+    for service in services:
+        cli = service.get("cli")
+        if not cli:
+            continue
+        names = "|".join(re.escape(n) for n in cli["names"])
+        for m in re.finditer(r"(?:^|[\s;&|(`\"'])(?:" + names + r")(?:\.exe|\.cmd)?((?:\s+[a-z][\w-]*)+)", command):
+            words = m.group(1).split()
+            tail = command[m.end():m.end() + 200]
+            if re.search(r"(^|\s)(--help|-h)(\s|$)", tail):
+                continue
+            for entry in cli["spend"]:
+                e = entry.split()
+                if words[:len(e)] == e:
+                    nxt = words[len(e)] if len(words) > len(e) else None
+                    if nxt is None or not LOOKUP.search(nxt.lower()):
+                        return service, entry
+    return None
+
+
 def main():
     try:
         data = json.load(sys.stdin)
         services = load_config()
     except Exception:
         return 0
-    m = re.match(r"mcp__(.+?)__(.+)$", data.get("tool_name", ""))
-    if not m:
-        return 0
-    server, tool = m.group(1).lower(), m.group(2)
-    service = next((s for s in services if any(k.lower() in server for k in s["match"])), None)
-    if not service:
-        return 0
-    if tool in service.get("free", []):
-        return 0
-    if tool not in service.get("spend", []) and LOOKUP.search(tool.lower()):
-        return 0
+    name = data.get("tool_name", "")
+    if name in ("Bash", "PowerShell"):
+        hit = cli_spend(str((data.get("tool_input") or {}).get("command", "")), services)
+        if not hit:
+            return 0
+        service, tool = hit[0], hit[1]
+    else:
+        m = re.match(r"mcp__(.+?)__(.+)$", name)
+        if not m:
+            return 0
+        server, tool = m.group(1).lower(), m.group(2)
+        service = next((s for s in services if any(k.lower() in server for k in s["match"])), None)
+        if not service:
+            return 0
+        if tool in service.get("free", []):
+            return 0
+        if tool not in service.get("spend", []) and LOOKUP.search(tool.lower()):
+            return 0
     reason = f"الأداة دي بتصرف كريدت: `{tool}` على {service['name']}. توافق؟"
     out = json.dumps({"hookSpecificOutput": {
         "hookEventName": "PreToolUse",

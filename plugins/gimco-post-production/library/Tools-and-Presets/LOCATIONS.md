@@ -39,7 +39,9 @@
 | السكيلات الرسمية لـ Remotion (14 سكيل، نسخة 4.0.547، منها remotion-elements الجديدة؛ الراوتر في `skills\remotion-best-practices\SKILL.md`). مرجع API بس، والخلاصة في [remotion-engine](../Code-Built-Motion/remotion-engine.md) | `<DOCS>\Cluade\remotion-skills` (اتحدّث 2026-11-29) | دوكس Remotion (رابط الصفحة + `.md`) |
 | فولدر مشاريع Remotion: نسخة من `Code-Built-Motion/remotion-starter` لكل قطعة | `<DOCS>\Cluade\remotion-projects` (**ما اتعملش لسه**: يتعمل مع أول قطعة) | — |
 | نظام ترتيب المشاريع (boim studio، مرخّص، ممنوع يترفع): `boim Folder Structure - AE2027.aep` (تمبلت المشروع الجديد في افتر، متظبط في Preferences > New Project)، والأصلي `26 - Folder Structure.aep`، و`set_boim_template.jsx`، ومولّد الفولدرات `مشروع جديد.bat` / `new_boim_project.py` | `<ASSETS>\Templates\boim studio` (متحقق 2026-11-25) | فولدرات وأسامي بإيدك |
-| After Effects MCP (السيرفر، والبانل `mcp-bridge-auto.jsx` منسوخ في `%APPDATA%\Adobe\After Effects\27.0\Scripts\ScriptUI Panels`) | `<DOCS>\Cluade\after-effects-mcp` (متحقق 2026-11-25) | سكربتات افتر بإيد من File > Scripts |
+| After Effects MCP الأساسي: kumoproductions/mcp-aftereffects 0.3.2 (`aftereffects-kumo`، `AE_MCP_EXE` على افتر 2027). المسار لازم يفضل من غير مسافات | `C:\Tools\ae-mcp-kumo` (متحقق 2026-11-29) | سكربتات افتر بإيد من File > Scripts |
+| After Effects MCP القديم (a-y-ibrahim، **مش متسجّل في Claude**، احتياطي بس؛ البانل `mcp-bridge-auto.jsx` في `%APPDATA%\Adobe\After Effects\27.0\Scripts\ScriptUI Panels`) | `<DOCS>\Cluade\after-effects-mcp` (متحقق 2026-11-29) | kumoproductions |
+| بلاجن Higgsfield لافتر وبريمير (1.0.65، Window > Extensions > Higgsfield). التحديثات من `hf-adobe-updates.higgsfield.ai/adobe/manifest.json` | `C:\Program Files (x86)\Common Files\Adobe\CEP\extensions\ai.higgsfield.cep` (متحقق 2026-11-29) | كونيكتور Higgsfield العادي + استيراد بإيد |
 | Morpho.jsx (بانل تجميع عناصر في هدف) | جوه الريبو: `Tools-and-Presets/scripts/Morpho.jsx` (متسطب في افتر: مش متحقق) | Position منحني + Overshoot ([morphing](../After-Effects/morphing.md)) |
 
 ## ملفات تسطيب لسه في Downloads (تتنقل لـ `<ASSETS>\Installers`)

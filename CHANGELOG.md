@@ -4,6 +4,12 @@
 - **patch** (1.2.**x**): تصحيح أو إضافة جوه ملف موجود.
 - **minor** (1.**x**.0): قسم أو وصفة أو ملف جديد، أو تغيير في طريقة شغل سكيل.
 
+## 1.15.0 — 2026-11-29
+- **هوك حماية الكريدت بيغطّي التيرمنال:** `hooks.json` بقى بيشغّل `credit_guard.py` على Bash وPowerShell كمان، وأي خدمة ممكن يبقى ليها بلوك `cli` في `credit_guard.json` (اسم الأداة والأوامر اللي بتصرف). Higgsfield: `generate create`، `product-photoshoot create`، `marketplace-cards create`، `soul-id create`، `marketing-studio dtc-ads`، و`website deploy/publish/contest`. أوامر البحث والتكلفة والانتظار و`--help` بتعدّي. اتجرّب على 17 حالة.
+- **After Effects MCP جديد أساسي:** kumoproductions/mcp-aftereffects (من غير بانل، أقل من ثانية للنداء، Ctrl+Z واحدة لكل نداء)، والقديم (a-y-ibrahim) اتشال من الإعدادات وفضل احتياطي. فخ: افتر 2027 بيتجاهل `-r` لسكربت في مسار فيه مسافات، فالسيرفر لازم في مسار من غير مسافات. الأماكن في LOCATIONS.
+- **Higgsfield:** بلاجن افتر وبريمير 1.0.65 + كونيكتور `higgsfield-ae`، والسكيلات الرسمية (9) + الـCLI. كلهم محتاجين تسجيل دخول مرة. صفوف في REQUIREMENTS وLOCATIONS.
+- **arabic-typography.md «فخاخ تقنية»:** لير النص العربي من الـMCP: الخط الديفولت مفيهوش عربي، والـTracking المتساب بيفصل الحروف، والإعدادات اللي تصلّحه.
+
 ## 1.14.2 — 2026-11-29
 - **REQUIREMENTS.md وLOCATIONS.md:** سكيلات Remotion المرجعية في `<DOCS>\Cluade\remotion-skills` اتحدّثت من 4.0.541 لـ 4.0.547 (14 سكيل، منها remotion-elements الجديدة)، والنسخة القديمة اتشالت برا الفولدر كباك أب. بلاجن remotion على 4.0.547، وHyperFrames على 0.9.106 (سكيل style-sampling جديد).
 - **الجهاز:** git بقى بيستخدم HTTPS لكل عناوين GitHub، عشان تحديث البلاجنز ماكانش بيعدّي (مفتاح SSH بتاع GitHub مش متسجّل).
