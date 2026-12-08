@@ -91,6 +91,11 @@ Twitch (بداله S_Shake وBCC Jitter)، Text Exploder (لاير لكل كلم
 ## 6. أدوات برا أدوبي
 | الأداة | ليه | ملاحظة |
 |---|---|---|
+| Playwright + Chrome/Chromium | رندر صفحات HTML فريم فريم ([html-frame-pipeline](plugins/gimco-post-production/library/Code-Built-Motion/html-frame-pipeline.md)) | `pip install playwright` |
+| rembg (موديل isnet-general-use) | عزل الأشخاص من الصور بحافة نضيفة (`cutout.py` في الكيت) | `pip install rembg` |
+| faster-whisper | توقيت الكلمات للفويس العربي (`vo_tools.py`) | `pip install faster-whisper` |
+| ElevenLabs (كونيكتور) | فويس أوفر متولّد ([voiceover-tts](plugins/gimco-post-production/library/Generation/voiceover-tts.md)) | خطة مجانية برصيد حروف شهري |
+| أداة فويس عربي في المتصفح (لهجات عربية وأصوات وثائقي) | فويس أوفر بلهجة مصرية بإعدادات أداء | من حساب المستخدم، والملف بيتسحب بالمتصفح |
 | ffmpeg | استخراج فريمات، وتفريغ مع Whisper، وأدوات البلاجن `qc_reel.py` و`talking_cut_plan.py` | اختياري (الأدوات محتاجاه) |
 | Whisper | تفريغ عربي على الجهاز | أو تفريغ Polite After |
 | Figma (المجاني كفاية) | لوحة إلهام وتصميم UI | |

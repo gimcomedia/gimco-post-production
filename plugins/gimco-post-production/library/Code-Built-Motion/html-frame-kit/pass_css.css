@@ -1,0 +1,7 @@
+/* html-frame-kit · الباسات: حط الكلاس tx على أي نص، والشخص المعزول id=cutout */
+body.text,body.matte{background:transparent}
+body.text .sc,body.matte .sc{background:transparent!important}
+body.text .sc *,body.matte .sc *{visibility:hidden}
+body.text .tx,body.text .tx *{visibility:visible}
+body.matte #cutout,body.matte #cutout *{visibility:visible}
+body.clean .tx{visibility:hidden}

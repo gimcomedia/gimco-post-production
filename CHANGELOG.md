@@ -4,6 +4,14 @@
 - **patch** (1.2.**x**): تصحيح أو إضافة جوه ملف موجود.
 - **minor** (1.**x**.0): قسم أو وصفة أو ملف جديد، أو تغيير في طريقة شغل سكيل.
 
+## 1.16.0 — 2026-12-08
+- **مراجعة ما بعد المشروع (ريل رياضي إيديتوريال بفويس أوفر، 9:16):** ملف جديد `Templates-and-Checklists/lessons-and-mistakes.md` فيه بروتوكول «قبل البدء» (المكتبة قبل أي فريم، جرد الخامة جوه المشروع، الأصول المعتمدة من نسخ قديمة تتعرض قبل ما تتشال، الناس في الصور، سطر التعارضات)، والأخطاء الحقيقية بالسبب الجذري والقاعدة (إبداعي، تقني، شغل، تواصل، QC، كفاءة، افتراضات)، وتشييك QC قبل أي نسخة تتعرض. و`Templates-and-Checklists/project-post-mortems.md` بقالب المراجعة وأول مراجعة.
+- **قسم تقني جديد:** `Code-Built-Motion/html-frame-pipeline.md` (موشن بالـ HTML فريم فريم: جدول كلمات، باسات clean / text alpha / matte، النص كبوابة، ستارة الانقلاب، Dual-Rail، كت-أوتس بتتزحلق بخطوط) + كيت متجرب `Code-Built-Motion/html-frame-kit/` (engine.js، render_passes، knockout، cutout، logo_darkmode، vo_tools، audio_mix، qc_sheet، capture_blob_audio).
+- **فويس أوفر:** `Generation/voiceover-tts.md` (فويس موجود الأول، تقدير التكلفة بنفس البرومبت، إعدادات صوت مصري عميق هادي، مطابقة النص كلمة بكلمة، شد الوقفات بدل التسريع).
+- **قواعد البيت:** دخول النص Fade + Rise من غير ماسك بيقص العربي، الهوك البصري ≤ ~0.4s، اللوجو على الغامق بألوان أيقونته، الأصول المعتمدة ما تتشالش من غير عرض، مشاهد قيمة البراند من داتا شغله.
+- **montage-hub:** بروتوكول قبل البدء، جرد الخامة والأصول المعتمدة، الربط بالريبو بدل «كمّل بالأساسيات»، تشييك القسم 8 قبل أي عرض، ومسار HTML والفويس في جدول المسارات. النسخة اتدمجت مع نسخة الحساب (كانت أحدث في نسخ الريفرنس والخرايط وتارجت −14 LUFS والفحوص)، وفقرات طويلة اتنقلت للمكتبة عشان الحجم: خطوات نسخ الريفرنس لـ code-built-motion-edits، والـ Showcase والفحوص التقنية لـ review-and-delivery-checklist (القسمين 7 و8).
+- REQUIREMENTS: Playwright + Chrome، rembg، faster-whisper، ElevenLabs، أداة الفويس العربي في المتصفح. الفهرس: صفين في INDEX، 10 صفوف في NEEDS، 4 ملفات في FILES.
+
 ## 1.15.0 — 2026-11-29
 - **هوك حماية الكريدت بيغطّي التيرمنال:** `hooks.json` بقى بيشغّل `credit_guard.py` على Bash وPowerShell كمان، وأي خدمة ممكن يبقى ليها بلوك `cli` في `credit_guard.json` (اسم الأداة والأوامر اللي بتصرف). Higgsfield: `generate create`، `product-photoshoot create`، `marketplace-cards create`، `soul-id create`، `marketing-studio dtc-ads`، و`website deploy/publish/contest`. أوامر البحث والتكلفة والانتظار و`--help` بتعدّي. اتجرّب على 17 حالة.
 - **After Effects MCP جديد أساسي:** kumoproductions/mcp-aftereffects (من غير بانل، أقل من ثانية للنداء، Ctrl+Z واحدة لكل نداء)، والقديم (a-y-ibrahim) اتشال من الإعدادات وفضل احتياطي. فخ: افتر 2027 بيتجاهل `-r` لسكربت في مسار فيه مسافات، فالسيرفر لازم في مسار من غير مسافات. الأماكن في LOCATIONS.

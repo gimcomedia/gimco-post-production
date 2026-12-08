@@ -223,6 +223,16 @@
 | موجرت متشفّر من طرف تالت | [encrypted-third-party-mogrts](MOGRT/encrypted-third-party-mogrts.md) | — |
 | بلاجن مناسب لإفكت | [plugins-by-need](Tools-and-Presets/plugins-by-need.md) | قسم «الموجود من غير بلاجن» |
 | شغل طبي | [Specialized/medical](Specialized/medical.md) | — |
+| أبدأ مشروع كامل من غير ما أكرر أخطاء قديمة (بروتوكول قبل البدء، أخطاء متسجلة بسببها والقاعدة) | [lessons-and-mistakes](Templates-and-Checklists/lessons-and-mistakes.md) (القسم 0 والقسم 8) | ✓ |
+| أراجع المشروع بعد ما يخلص وأسجّل اللي اتعلمناه | [project-post-mortems](Templates-and-Checklists/project-post-mortems.md) · [lessons-and-mistakes](Templates-and-Checklists/lessons-and-mistakes.md) (القسم 9) | ✓ |
+| موشن بفويس أوفر بالـ HTML وChrome فريم فريم، وتسليم Clean + Text Alpha ProRes 4444 + ستيمات | [html-frame-pipeline](Code-Built-Motion/html-frame-pipeline.md) (الكيت: `Code-Built-Motion/html-frame-kit/`) | ✓ نفس المشاهد في افتر |
+| فوتيج بيتحرك جوه حروف كلمة كبيرة والكاميرا بتغوص جوه الحرف (Text-as-Portal) | [html-frame-pipeline](Code-Built-Motion/html-frame-pipeline.md) (القسم 3) | ✓ Text layer كـ Track Matte + Scale على أعرض نقطة في الحرف |
+| انتقال بستارة يقلب الفيديو من فاتح لغامق (Inversion) والمزيكا تفتح معاه | [html-frame-pipeline](Code-Built-Motion/html-frame-pipeline.md) (القسم 3) · [audio_mix.sh في الكيت](Code-Built-Motion/html-frame-pipeline.md) | ✓ Linear Wipe |
+| كذا شخص معزول بيتزحلقوا وخط بيسحب الواحد للتاني على كلمات الجملة | [html-frame-pipeline](Code-Built-Motion/html-frame-pipeline.md) (القسم 3 · `slideFigures`) | ✓ Position بأوفرشوت + Trim Paths |
+| نسخة لوجو للخلفية الغامقة من غير ما ألوان الأيقونة تضيع | [html-frame-pipeline](Code-Built-Motion/html-frame-pipeline.md) (`logo_darkmode.py`) · [lessons-and-mistakes](Templates-and-Checklists/lessons-and-mistakes.md) | ✓ Fill أبيض على لاير الكلام بس |
+| النص الداخل بماسك بيقص نقط العربي | [lessons-and-mistakes](Templates-and-Checklists/lessons-and-mistakes.md) (القسم 2) | ✓ Fade + Rise |
+| أعزل شخص من صورة بحافة نضيفة وأتأكد إنه كامل | [html-frame-pipeline](Code-Built-Motion/html-frame-pipeline.md) (`cutout.py`) | ✓ Roto Brush / Remove Background في فوتوشوب |
+| فويس أوفر متولّد عميق وهادي وواقعي (الأداة، الإعدادات، الفحص، شد الوقفات) | [voiceover-tts](Generation/voiceover-tts.md) | تسجيل بشري |
 | مراجعة قبل التسليم | [review-and-delivery-checklist](Templates-and-Checklists/review-and-delivery-checklist.md) | ✓ |
 | موافقة على توليد بكريدتس | [generation-approval-brief](Templates-and-Checklists/generation-approval-brief.md) | — |
 | أداة أو ملف موجود فين | [LOCATIONS](Tools-and-Presets/LOCATIONS.md) | — |
