@@ -12,10 +12,6 @@
 | أقص السكوت والإعادات وأختار الـselects | [cutting-and-selects](Editorial/cutting-and-selects.md) · [polite-after-pro](Tools-and-Presets/polite-after-pro.md) (Silence Remover) | ✓ |
 | إيقاع مش ممل / موجات طاقة | [structure-hook-safezone-pacing](Editorial/structure-hook-safezone-pacing.md) · [timeline-principles](Premiere/timeline-principles.md) | ✓ |
 | أتعلم ستايل فيديو ريفرنس | [reference-analysis](Editorial/reference-analysis.md) | ✓ |
-| أنسخ ريفرنس 1:1 بالقياس (REF وDIFF لكل بيت) | [code-built-motion-edits](Code-Built-Motion/code-built-motion-edits.md) (نسخ ريفرنس 1:1) · [code-built-motion-prompts](Code-Built-Motion/code-built-motion-prompts.md) (القالب 4) | ✓ نفس المنهج في افتر بالقياس على فريمات الريفرنس |
-| إعلان أو موشن معروض على شاشة مكتب أو لابتوب في أوضة حقيقية | [code-built-motion-edits](Code-Built-Motion/code-built-motion-edits.md) (الشاشة في الأوضة) · [code-built-motion-prompts](Code-Built-Motion/code-built-motion-prompts.md) (القالب 3) | ✓ Corner Pin أو Mocha، وGlow خفيف ونور الشاشة على المكتب |
-| بوست قبل/بعد: الخام بالأبيض والأسود جنب الإيديت | [code-built-motion-edits](Code-Built-Motion/code-built-motion-edits.md) (إطار العرض قبل/بعد) · [code-built-motion-prompts](Code-Built-Motion/code-built-motion-prompts.md) (القالب 5) | ✓ كومب 1080×1920 بكارتين متزامنين |
-| نسخ كتير من نفس الإيديت لفروع أو حملات | [code-built-motion-edits](Code-Built-Motion/code-built-motion-edits.md) (اللون والتايب) | ✓ لون الأكسنت كنترول واحد في لاير الكنترول أو الموجرت |
 | قطعة موشن بالكود بـ Remotion (ستارتر البيت: باونس، عربي متصل، كابشن عند الصدر، ProRes 4444 شفاف) / قالب واحد يطلع منه نسخ ببيانات مختلفة | [remotion-engine](Code-Built-Motion/remotion-engine.md) (الستارتر · القسم 8) | ✓ كومب في افتر + موجرت بكنترولز |
 | تفريغ كابشن عربي محلي بأمر Remotion / عناصر Remotion جاهزة (Elements) أضيفها للكومب / أحدّث Remotion لآخر نسخة | [remotion-engine](Code-Built-Motion/remotion-engine.md) (التسطيب، أدوات جاهزة: Elements والكابشن) | ✓ أداة التفريغ اللي عندنا |
 | فيديو كامل بالكود من بلاجن جاهز: شوريل أو إعلان منتج، أنيميشن 2D بحكاية، كت سريع على البيت، شرح HTML تفاعلي، PPT متحرك | [remotion-engine](Code-Built-Motion/remotion-engine.md) (القسم 1: البلاجنز المتسطبة) | ✓ افتر بنفس الهيكل |
@@ -57,7 +53,7 @@
 | إعلان خدمة / عرض بوعود وهدايا وندرة | [recipe-offer-two-worlds](After-Effects/recipe-offer-two-worlds.md) · [focus-moments-and-endings](Visual-Direction/focus-moments-and-endings.md) | ✓ |
 | متكلم كروما وخلفيته بتتغير مع الكلام / كشف الأخضر | [recipe-glass-ui-over-speaker](After-Effects/recipe-glass-ui-over-speaker.md) (عوالم بتتبدل) · [sentence-to-technique](Visual-Direction/sentence-to-technique.md) | ✓ Keylight |
 | شوريل / بوست بورتفوليو قبل وبعد | [recipe-glass-ui-over-speaker](After-Effects/recipe-glass-ui-over-speaker.md) (عرض الشغل كشوريل) | ✓ |
-| ريل شوريل قبل وبعد لكذا فيديو: إزاي اللقطة اتبنت (بوابة، تشريح طبقات 3D، ممر مشاهد) | [code-built-motion-edits](Code-Built-Motion/code-built-motion-edits.md) (شوريل قبل/بعد متحرك) · [remotion-engine](Code-Built-Motion/remotion-engine.md) (الأسس 16–18) | ✓ نفس الطبقات في افتر: ماسك Roto على الخام + النهائي فوقه |
+| ريل شوريل قبل وبعد لكذا فيديو: إزاي اللقطة اتبنت (بوابة، تشريح طبقات 3D، ممر مشاهد) | [remotion-engine](Code-Built-Motion/remotion-engine.md) (القسم 9 · الأسس 16–18) | ✓ نفس الطبقات في افتر: ماسك Roto على الخام + النهائي فوقه |
 | ترانزيشن موجة مية / ذكرى / حلم / كشف من نقطة | [plugins-by-need](Tools-and-Presets/plugins-by-need.md) (BCC Ripple Dissolve) | ✓ Wave Warp + Radial Wipe |
 | ترانزيشن بين مشهدين (Native) | [framing-and-cut-transitions](Visual-Direction/framing-and-cut-transitions.md) · [caption-and-reel-recipes](After-Effects/caption-and-reel-recipes.md) · [preset-values](Premiere/preset-values.md) | ✓ |
 | ترانزيشن مولّد بين لقطتين | [start-end-transitions](Generation/start-end-transitions.md) · [transition-families-and-prompt-structure](Generation/transition-families-and-prompt-structure.md) | Native فوق |

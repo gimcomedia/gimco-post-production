@@ -55,23 +55,5 @@
 | درس «How to Edit viral Reel Like Uzb in After effects» (Pelleaval Academy، يوتيوب) + سكربت Smart Bounce 1.0 (pelleaval) | After-Effects/recipe-tracked-hook-title-and-chip، Tools-and-Presets/plugins-by-need (Smart Bounce) |
 | Tutorial: Create Your First CLEAN & PREMIUM Edit in After Effects – Part 3 (YouTube, 2026) | تغميق تحت النص بماسك معكوس، دخول CC Lens، لمعة Cutout على الشيبس، قاعدتين (نفس مكان النص بين الكادرات، والكيفريم برا بداية اللاير). باقي الدرس متغطي أو صاخب على ذوقنا. |
 | Tutorial: Master the CLEAN Edit / Create a PREMIUM Edit From Scratch in 60 Minutes – Part 4 (Render Rush، YouTube، 2026): الفيديو كله اتذاكر فريم فريم والألوان اتقاست من الشاشة | After-Effects/recipe-brand-palette-frames-reel.md (جديد)، Tools-and-Presets/plugins-by-need (Num) |
-| 45 جايد مجاني من Edita Club ([editaclub.com/g](https://editaclub.com/g/))، اتذاكروا في نوفمبر 2026: الشرح ثانية بثانية والبرومبتات والفيديوهات (30 إيديت مختلف، والباقي نفس الإيديت بلون أكسنت أو خلفية تانية). البرومبتات ما اتنقلتش بالحرف؛ المبادئ والقوالب بكتابتنا | Code-Built-Motion/code-built-motion-edits (جديد)، Code-Built-Motion/code-built-motion-prompts (جديد) |
-| سكيلات Remotion الرسمية (Remotion Agent Skills من remotion-dev، 13 سكيل، نسخة 4.0.541، والتحديثات لحد 4.0.547 من سجل الكوميتات والدوكس في 2026-11-25)، اتقرت كلها واتقارنت بالنظام في نوفمبر 2026، والأرقام اتقاست من مكتبة Remotion 4.0.544 نفسها. ما اتنقلتش بالحرف: المبادئ والكود بكتابتنا | Code-Built-Motion/remotion-engine (جديد) والستارتر، After-Effects/rhythm-easing-expressions، Editorial/cutting-and-selects، Visual-Direction/arabic-typography و framing-and-cut-transitions و layout-principles، Code-Built-Motion/code-built-motion-edits، Premiere/xml-srt-markers-delivery، LOCATIONS |
+| سكيلات Remotion الرسمية (Remotion Agent Skills من remotion-dev، 13 سكيل، نسخة 4.0.541، والتحديثات لحد 4.0.547 من سجل الكوميتات والدوكس في 2026-11-25)، اتقرت كلها واتقارنت بالنظام في نوفمبر 2026، والأرقام اتقاست من مكتبة Remotion 4.0.544 نفسها. ما اتنقلتش بالحرف: المبادئ والكود بكتابتنا | Code-Built-Motion/remotion-engine (جديد) والستارتر، After-Effects/rhythm-easing-expressions، Editorial/cutting-and-selects، Visual-Direction/arabic-typography و framing-and-cut-transitions و layout-principles، _archive/Code-Built-Motion/code-built-motion-edits (مؤرشف في 1.17.0)، Premiere/xml-srt-markers-delivery، LOCATIONS |
 | بلاجنز Motion Reel (Aries-Spring) وTweenkit (wmzspace/claude-motion-skills) وAnimation Studio (i-afaqrashid)، اتقروا واتقارنوا بالنظام في 2026-11-24. اتاخد منهم مبادئ بس بكلامنا: جولة النقد بالدرجات وشيت الموبايل (Motion Reel)، واختبار تغيير الموضوع (طريقة الموتيف في Tweenkit) | Templates-and-Checklists/review-and-delivery-checklist (القسم 6)، Editorial/idea-and-scene-plan (s09)، Code-Built-Motion/remotion-engine (القسم 1) |
-
-### ريفرنسات Edita Club للرجوع لها
-
-الصفحة فيها الشرح ثانية بثانية والفيديو.
-
-| الريفرنس | ليه نرجع له |
-|---|---|
-| [spotlight-type](https://editaclub.com/g/spotlight-type/) | تايب حركي ورا الشخص في 7.5 ث: ترتيب الطبقات، إيقاع انفجار ثم ثبات، X للغلط وصح للصح |
-| [lime-edit](https://editaclub.com/g/lime-edit/) | متكلم 16:9: كانفاس بلون واحد، كلمة ورا الشخص، عداد فلوس، نص على stroke، قفلة بصفوف باهتة |
-| [herbalist](https://editaclub.com/g/herbalist/) | إنترفيو: بي رول على الكلمة، سبليت بيتبدل، chips للّيستة، قاموس أنواع السطور |
-| [clinic-ad](https://editaclub.com/g/clinic-ad/) | إعلان عيادة 75 ث: كلمة ورا الدكتورة كبصمة متكررة، كروت أسئلة، رحلة المريض على خط |
-| [podcast-edit](https://editaclub.com/g/podcast-edit/) | بودكاست تحريري رمادي: كتاوت + سيريف عملاق، ink wipe، light leak، لون مرتين بس |
-| [glass-ad](https://editaclub.com/g/glass-ad/) | إعلان منتج على شاشة مكتب: جلاس، نفق موبايلات، كبسولة تحميل، تثبيت الشاشة |
-| [daily-cut](https://editaclub.com/g/daily-cut/) | قصة UI في 7 بيتات بالكروت والكالندر، من غير كابشن |
-| [75](https://editaclub.com/g/75/) | موشن على لابتوب في أوضة: relight من الشاشة، انعكاس، ومثال نوتس حقيقي |
-| [route-duel](https://editaclub.com/g/route-duel/) | مقارنة أمينة بين نسختين بأحكام أحمر/أخضر على شاشة مقوسة |
-| [pixel-type](https://editaclub.com/g/pixel-type/) | تايب بكسل وفك شفرة الكلمة وقائمة اختيار (لاتيني؛ في العربي كلمة بكلمة) |

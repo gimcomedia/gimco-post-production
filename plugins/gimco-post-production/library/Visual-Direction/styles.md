@@ -47,7 +47,6 @@ QC قبل التسليم: كونتاكت شيت بيت بيت، كل كلمة ق
 ```
 
 ## 4) برومبتات مشتركة
-- **نسخ ريفرنس 1:1 على خامتي** (REF.md وDIFF.md والقياس من الفريمات): [code-built-motion-prompts](../Code-Built-Motion/code-built-motion-prompts.md) القسم 4، والطريقة في [reference-analysis](../Editorial/reference-analysis.md).
 - **ملاحظات التعديل:**
 
 ```text
@@ -80,10 +79,6 @@ QC قبل التسليم: كونتاكت شيت بيت بيت، كل كلمة ق
 | **مجلة / حوار** | سلطة وهدوء وثقة | دكتور أو خبير، حوار، رأي | [styles/magazine-interview.md](styles/magazine-interview.md) |
 | **وثائقي واقعي** | حقيقي وصادق | قصة حقيقية، شهادة عميل، خلف الكواليس | [styles/documentary.md](styles/documentary.md) |
 | **شاشة مقسومة** | بيشرح بالدليل | تعليق على سكرين شوتس أو أخبار، شرح بالأدلة | [styles/split-screen.md](styles/split-screen.md) |
-| **كلمات على الحيطة** | جريء ولون واحد | ريل تعليمي أو تسويقي 20–40ث بمتكلم واحد | [styles/words-on-wall.md](styles/words-on-wall.md) |
-| **كليب بودكاست تحريري** | ذكي ومتنوع من غير ما الصوت يتلمس | مقطع 13–30ث من بودكاست أو حوار فيه جملة قوية | [styles/podcast-editorial.md](styles/podcast-editorial.md) |
-| **شرح بصفحات جرافيك** | واضح ومرتب، كل جملة ليها شكل | فكرة فيها أرقام أو ليستة أو مثال | [styles/graphic-pages-explainer.md](styles/graphic-pages-explainer.md) |
-| **مقابلة + بي-رول** | قصة حقيقية بأكتر من صوت | مادة خام طويلة بمتكلم أو اتنين وبي-رول متاح | [styles/interview-broll.md](styles/interview-broll.md) |
 
 ### إعلان منتج أو خدمة
 | الستايل | الإحساس | يناسب | الكارت |
@@ -93,8 +88,6 @@ QC قبل التسليم: كونتاكت شيت بيت بيت، كل كلمة ق
 | **عرض بعالمين** | واضح ومقنع | عرض، مقارنة، خدمة بتحل مشكلة | [styles/two-worlds.md](styles/two-worlds.md) |
 | **UGC طبيعي** | حقيقي وقريب | منتج يتباع بتجربة عميل | [styles/ugc.md](styles/ugc.md) |
 | **منتج 3D / مولّد** | مبهر ومستحيل يتصوّر | لانش، منتج تقني، مفيش تصوير | [styles/product-3d.md](styles/product-3d.md) |
-| **إعلان خدمة طويل** | مقنع وكامل | عيادة، خدمة، عرض 30–75ث | [styles/service-ad-long.md](styles/service-ad-long.md) |
-| **القصة بالأرقام** | سريع ومقنع بالأرقام | عيادة أو خدمة بتحل مشكلة متراكمة، 6–8ث | [styles/numbers-story.md](styles/numbers-story.md) |
 
 ### موشن من غير متكلم وفيديو براند
 | الستايل | الإحساس | يناسب | الكارت |
@@ -103,11 +96,6 @@ QC قبل التسليم: كونتاكت شيت بيت بيت، كل كلمة ق
 | **مشهد 3D بـ UI** | عالم كامل بيتلف فيه | SaaS، براند تقني | [styles/3d-ui-scene.md](styles/3d-ui-scene.md) |
 | **عالم شيبات وهولوجرام** | بصري ومبهر | براند بصري، إنترو، لانش | [styles/shape-world.md](styles/shape-world.md) |
 | **فيلم براند سينمائي** | قصة البراند بإحساس فيلم | عن الشركة، قصة البراند | [styles/brand-film.md](styles/brand-film.md) |
-| **ريل عناوين فخم قصير** | فخم وقصير وواثق | 6–10ث، لقطة أو اتنين لشخص أو منتج، رسالة 4 سطور | [styles/premium-titles.md](styles/premium-titles.md) |
-| **سرد بفويس أوفر وصور** | قصة شخصية بإحساس مجلة | قصة دكتور أو مؤسس براند، حملة مناسبة | [styles/vo-photo-story.md](styles/vo-photo-story.md) |
-| **خرائط وأماكن** | واضح وعملي | إزاي توصل للفرع، افتتاح فرع، جولة منطقة | [styles/maps-places.md](styles/maps-places.md) |
-| **جريد 2×2 لعرض الأعمال** | بيوري التنوع في ثواني | بوست بورتفوليو يوري 4 ستايلات في 6–20ث | [styles/portfolio-grid.md](styles/portfolio-grid.md) |
-| **تغليف النشر (الخام جنب الإيديت)** | بيبيع شغلك | بوست لصفحتك يوري الفرق | [styles/publish-wrap.md](styles/publish-wrap.md) |
 
 ### طبي
 | الستايل | الإحساس | يناسب | الكارت |

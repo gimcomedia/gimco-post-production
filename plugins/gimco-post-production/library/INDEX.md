@@ -6,7 +6,7 @@
 
 | عايز إيه | افتح |
 |---|---|
-| أول خطوة في أي شغل كامل الستايل بتاعه مش متحدد | [كتالوج الستايلات](Visual-Direction/styles.md) (36 ستايل ببرومبتها، والكارت يتفتح بعد الاختيار بس) + [direction-menu](Visual-Direction/direction-menu.md) + [قواعد البيت](Visual-Direction/style-systems.md) |
+| أول خطوة في أي شغل كامل الستايل بتاعه مش متحدد | [كتالوج الستايلات](Visual-Direction/styles.md) (25 ستايل ببرومبتها، والكارت يتفتح بعد الاختيار بس) + [direction-menu](Visual-Direction/direction-menu.md) + [قواعد البيت](Visual-Direction/style-systems.md) |
 | نوع الطلب ← الوصفة والأقسام | الجدول تحت «ابدأ هنا» |
 | احتياج محدد («نص ورا شخص»، «كارت يتمدد مع العربي»…) | [NEEDS](NEEDS.md): **دوّر فيه بكلمة، ما تقراهوش كله** |
 | ملف معين أو قسم من المكتبة | [FILES](FILES.md) |
@@ -40,7 +40,7 @@
 | هوك تايتل بلون البراند ماشي مع راس المتكلم (كلمات وتاجات ونقط منوّرة وجريد باهت)، أو شيب بدايرة «+» وبار بيتفتح | [recipe-tracked-hook-title-and-chip](After-Effects/recipe-tracked-hook-title-and-chip.md) | القسم 2 (التصميم) · 3 (الحركة) · 4 (الشيب) · 6 (على ذوقنا) · [قواعد البيت](Visual-Direction/style-systems.md) |
 | ريل متكلم لبراند (عرض أو فلوس أو أرقام) بهويته: ست غامق ولون البراند وكادر لكل جملة (كلمة كبيرة، بوكسات، تشيك ليست، عدّاد، مقارنة رقمين) | [recipe-brand-palette-frames-reel](After-Effects/recipe-brand-palette-frames-reel.md) | القسم 1 (هوية البراند) · 2 (الباليتة) · 3 (تجهيز الكادر) · 4 (الكادرات) · 6 (الانتقالات) · 8 (على ذوقنا) |
 | موشن بفويس أوفر من غير متكلم بالـ HTML فريم فريم (بوابة نص، ستارة انقلاب، Dual-Rail، كت-أوتس بتتزحلق) وتسليم باسات لبريمير | [html-frame-pipeline](Code-Built-Motion/html-frame-pipeline.md) · [voiceover-tts](Generation/voiceover-tts.md) | القسم 1 (الهيكل وجدول الكلمات) · 2 (الباسات) · 3 (المشاهد) · 4 (الكيت) · [lessons-and-mistakes](Templates-and-Checklists/lessons-and-mistakes.md) |
-| إيديت كامل مبني بالكود (من غير افتر)، أو نسخ ريفرنس 1:1 بالقياس، أو بوست قبل/بعد، أو قالب بيتكرر لفروع وحملات | [remotion-engine](Code-Built-Motion/remotion-engine.md) · [code-built-motion-edits](Code-Built-Motion/code-built-motion-edits.md) · [code-built-motion-prompts](Code-Built-Motion/code-built-motion-prompts.md) | Remotion: القسم 1 (إمتى، والبلاجنز المتسطبة) · 2 (التسطيب) · 4 (الباونس) · 8 (الخطوات) والستارتر · المبادئ: الخطة بالكلمة، قاموس أنواع السطور، الحركة بالأرقام، الشاشة في الأوضة، النسخ 1:1، إطار العرض · القوالب 1–6 · [قواعد البيت](Visual-Direction/style-systems.md) |
+| إيديت أو قطعة مبنية بالكود (من غير افتر)، أو قالب بيتكرر لفروع وحملات، أو شوريل قبل/بعد | [remotion-engine](Code-Built-Motion/remotion-engine.md) | القسم 1 (إمتى، والبلاجنز المتسطبة) · 2 (التسطيب) · 4 (الباونس) · 8 (الخطوات) · 9 (شوريل قبل/بعد) والستارتر · [قواعد البيت](Visual-Direction/style-systems.md) |
 
 مكتبة المراجع الثابتة لنظام السكيلات v2. السكيلات فيها القرار والخطوات، والمكتبة فيها التفاصيل والوصفات والقيم.
 - كل ملف فيه في أوله: الاستخدام، المكان، المتطلبات، البديل Native.

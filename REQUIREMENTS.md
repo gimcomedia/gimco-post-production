@@ -131,7 +131,7 @@ Twitch (بداله S_Shake وBCC Jitter)، Text Exploder (لاير لكل كلم
 Polite After Pro + Wife، SaveObjects وScenes For saveObject، vahid_graph، Apple PF Pack V2، Trend 2026، Finzar Animations 2.0، Mahmoud's Presets، Morpho v2.1، Highlighter 2.0، ProximityPro، Morph Studio، Smart Bounce 1.0، تمبليتات VOLT.
 
 ### مجاني
-Reel Studio (رخصة MIT، تفاصيلها في [`LICENSES.md`](plugins/gimco-post-production/library/LICENSES.md))، و45 جايد من Edita Club (editaclub.com/g)، ودروس يوتيوب (Foldspace، Cosmic، CLEAN & PREMIUM Edit، How to Edit viral Reel Like Uzb، وغيرها). القايمة الكاملة بمين دخل فين في قسم «المصادر» في [`INDEX.md`](plugins/gimco-post-production/library/INDEX.md).
+Reel Studio (رخصة MIT، تفاصيلها في [`LICENSES.md`](plugins/gimco-post-production/library/LICENSES.md))، ودروس يوتيوب (Foldspace، Cosmic، CLEAN & PREMIUM Edit، How to Edit viral Reel Like Uzb، وغيرها). القايمة الكاملة بمين دخل فين في قسم «المصادر» في [`INDEX.md`](plugins/gimco-post-production/library/INDEX.md).
 
 ## 8. الفولدرات على جهاز جديد
 - حط الريبو `gimco-post-production` وفولدر `Post-Production-Assets` جنب بعض.
