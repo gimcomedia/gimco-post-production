@@ -12,9 +12,9 @@
 - `plugins/gimco-post-production/library/` — مكتبة المراجع (ابدأ من `INDEX.md` الموجّه ← «ابدأ هنا»، والبحث بالاحتياج في `NEEDS.md`، و«قواعد البيت» في `Visual-Direction/style-systems.md`).
 
 ## إزاي بيتحدّث
-الريبو ده المصدر الوحيد. خطوات أي تحديث في [`CLAUDE.md`](CLAUDE.md)، وكل تحديث متسجل في [`CHANGELOG.md`](CHANGELOG.md)، والفحص قبل أي commit: `python3 tools/check_system.py`.
+الريبو ده المصدر الوحيد. خطوات أي تحديث في [`AGENTS.md`](AGENTS.md)، وكل تحديث متسجل في [`CHANGELOG.md`](CHANGELOG.md)، والفحص قبل أي commit: `python -X utf8 tools/check_system.py`.
 
-**رفع وتحديث كل حاجة مرة واحدة (ويندوز):** دبل كليك على `sync.bat` في أول الريبو: بيفحص الريبو (`check_system.py`، ولو فشل ما بيعملش commit)، وبيعمل commit لأي تعديل برسالة فيها رقم النسخة من أول CHANGELOG، وبعدين pull ثم push، ويقفل على DONE أو سبب الفشل.
+**رفع وتحديث كل حاجة مرة واحدة (ويندوز):** دبل كليك على `sync.bat` في أول الريبو: بيفحص الريبو (`check_system.py`، ولو فشل ما بيعملش commit)، وبيعمل commit لأي تعديل برسالة فيها رقم النسخة من أول CHANGELOG، وبعدين pull وفحص تاني ثم push، ويقفل على DONE أو سبب الفشل.
 
 **تحديث بس من غير رفع:** دبل كليك على `pull.bat` في أول الريبو. بيعمل `git pull --ff-only` ويقفل على رسالة Done أو Pull failed. لو فشل: افتح GitHub Desktop وشوف التعديلات المحلية.
 

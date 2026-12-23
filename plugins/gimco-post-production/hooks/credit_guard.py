@@ -9,6 +9,7 @@ Which servers count is in credit_guard.json next to this file:
     the connector's id (mcp__440323b2-...__...), so a service lists both.
   - "spend": tool names that always spend (for servers whose tools are known).
   - "free": tool names that never spend, beyond the lookup words below.
+  - "only_spend": true for a server that is mostly free local tools: only its "spend" list asks.
   - "cli": {"names": [...], "spend": ["generate create", ...]} for a service's command-line tool,
     checked on Bash and PowerShell calls (the Higgsfield skills spend through the `higgsfield` CLI).
 A tool on a listed server spends unless its name is a lookup (get, list, search, cost, status...).
@@ -79,7 +80,7 @@ def main():
             return 0
         if tool in service.get("free", []):
             return 0
-        if tool not in service.get("spend", []) and LOOKUP.search(tool.lower()):
+        if tool not in service.get("spend", []) and (service.get("only_spend") or LOOKUP.search(tool.lower())):
             return 0
     reason = f"الأداة دي بتصرف كريدت: `{tool}` على {service['name']}. توافق؟"
     out = json.dumps({"hookSpecificOutput": {

@@ -1,5 +1,5 @@
 # فحص الريبو قبل أي commit: السكيلات + المكتبة + النسخة.
-# الاستخدام (من أول الريبو): python3 tools/check_system.py
+# الاستخدام (من أول الريبو): python -X utf8 tools/check_system.py
 import os, re, sys, json
 ROOT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLUGIN = os.path.join(ROOT, "plugins", "gimco-post-production")
@@ -30,6 +30,8 @@ def rel(p): return os.path.relpath(p, LIB).replace(os.sep, "/")
 def is_lookup(p): return os.path.dirname(p) == LIB and os.path.basename(p) in LOOKUP
 # جزء من وصفة متقسمة: جوه فولدر ليه ملف بنفس الاسم جنبه (الملف ده هو خريطة الأقسام)
 def is_part(p): return os.path.exists(os.path.dirname(p) + ".md")
+# library/_archive مواد متشالة من الشغل: بيتفحص فيها الأسماء والمسارات والحروف المخفية، مش الروابط والراس والفهرس
+def live_files(): return [p for p in md_files(LIB) if not rel(p).startswith("_archive/")]
 
 # 1) أسماء المصادر برا السكيلات (سطر رخصة MIT استثناء)
 hits = [f"{os.path.relpath(p, ROOT)}:{i}:{b}" for p in md_files(SKILLS) for i, l in enumerate(read(p).split("\n"), 1)
@@ -41,7 +43,7 @@ hits = [f"{os.path.relpath(p, LIB)}:{i}:{b}" for p in md_files(LIB) if os.path.b
 check("أسماء المصادر في فهرس المكتبة بس", not hits, "; ".join(hits[:10]))
 # 3) الروابط النسبية في المكتبة شغالة
 bad, n = [], 0
-for p in md_files(LIB):
+for p in live_files():
     for m in re.finditer(r"\]\(([^)#:]+\.md)\)", read(p)):
         n += 1
         if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(p), m.group(1)))): bad.append(f"{os.path.relpath(p, LIB)} -> {m.group(1)}")
@@ -57,7 +59,7 @@ for p in md_files(SKILLS):
         n += 1
         if not any(os.path.exists(os.path.join(LIB, d, m.group(0) + ".md")) for d in LIB_DIRS.split("|")): bad.append(f"{os.path.relpath(p, SKILLS)} -> {m.group(0)}")
 check(f"مراجع المكتبة في السكيلات موجودة ({n} مرجع)", not bad, "; ".join(sorted(set(bad))))
-# 5) مفيش إشارة للفولدرات القديمة المتقفلة (غير جملة الإقفال في montage-hub)
+# 5) مفيش إشارة للفولدرات القديمة (اتشالت من الجهاز)
 hits = []
 for p in list(md_files(SKILLS)) + list(md_files(LIB)):
     for i, l in enumerate(read(p).split("\n"), 1):
@@ -73,13 +75,13 @@ for d in sorted(os.listdir(SKILLS)):
     if not re.search(r"من غير المكتبة|مش متاحة", t): bad.append(d + ": أساسيات من غير المكتبة")
 check("كل SKILL.md فيه وصف + معيار نتيجة + أساسيات من غير المكتبة", not bad, "; ".join(bad))
 # 7) راس كل ملف مكتبة: الاستخدام / المكان / المتطلبات / البديل Native
-bad = [f"{rel(p)}:{k}" for p in md_files(LIB) if not is_lookup(p) and not is_part(p)
+bad = [f"{rel(p)}:{k}" for p in live_files() if not is_lookup(p) and not is_part(p)
        for k in ("الاستخدام", "المكان", "المتطلبات", "البديل Native") if f"**{k}:**" not in read(p)[:1500]]
 check("راس كل ملف مكتبة كامل", not bad, "; ".join(bad[:10]))
 # 8) كل ملف مكتبة متفهرس في FILES.md، وكل جزء متسجل في خريطة أقسام ملفه
 idx = read(os.path.join(LIB, "INDEX.md")) + read(os.path.join(LIB, "FILES.md"))
-miss = [rel(p) for p in md_files(LIB) if not is_lookup(p) and not is_part(p) and rel(p) not in idx]
-miss += [rel(p) + " (مش في خريطة أقسامه)" for p in md_files(LIB) if is_part(p)
+miss = [rel(p) for p in live_files() if not is_lookup(p) and not is_part(p) and rel(p) not in idx]
+miss += [rel(p) + " (مش في خريطة أقسامه)" for p in live_files() if is_part(p)
          and os.path.basename(os.path.dirname(p)) + "/" + os.path.basename(p) not in read(os.path.dirname(p) + ".md")]
 check("كل ملفات المكتبة متفهرسة (FILES.md + خرايط الأقسام)", not miss, "; ".join(miss[:10]))
 # 9) رقم النسخة في plugin.json = أول نسخة في CHANGELOG.md
@@ -109,7 +111,7 @@ check(f"الأحجام (INDEX ≤{LIMITS['INDEX.md']}KB، ملف مكتبة ≤{
 
 # 13) مفيش حروف تحكم مخفية: مسار ويندوز اتكتب من سكربت كنص عادي بيقلب \f و\a و\v و\r لحروف مش باينة بتبوّظ الملف
 CTRL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]|\r(?!\n)")
-roots = [os.path.join(ROOT, f) for f in ("CHANGELOG.md", "CLAUDE.md", "README.md", "REQUIREMENTS.md")]
+roots = [os.path.join(ROOT, f) for f in ("AGENTS.md", "CHANGELOG.md", "CLAUDE.md", "README.md", "REQUIREMENTS.md")]
 bad = [f"{os.path.relpath(p, ROOT)}:{read(p)[:m.start()].count(chr(10)) + 1}"
        for p in list(md_files(SKILLS)) + list(md_files(LIB)) + [r for r in roots if os.path.exists(r)]
        for m in [CTRL.search(read(p))] if m]

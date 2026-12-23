@@ -1,7 +1,26 @@
 {
   "services": [
     {
+      "name": "Higgsfield (After Effects / Premiere / Blender)",
+      "match": ["higgsfield-ae", "higgsfield_ae"],
+      "only_spend": true,
+      "spend": ["bl_generate_3d", "bl_generate_image", "bl_image_to_3d", "bl_generate_motion"]
+    },
+    {
+      "name": "Blender",
+      "match": ["blender"],
+      "only_spend": true,
+      "spend": ["generate_3d", "generate_image", "generate_video", "generate_gaussian_world", "rig_model", "render_cloud"]
+    },
+    {
+      "name": "ElevenLabs",
+      "match": ["cf0cb92c-303e-4b5d-a731-518b7bff82c5"],
+      "only_spend": true,
+      "spend": ["creative_generate_image", "creative_generate_video", "creative_generate_speech", "creative_generate_in_flow", "creative_edit_image", "creative_design_voice", "creative_run_app", "creative_run_flow_nodes", "creative_transcribe_audio", "agents_outbound_call", "agents_submit_batch_call"]
+    },
+    {
       "name": "Higgsfield",
+      "spend": ["execute_preset"],
       "match": [
         "higgsfield",
         "440323b2-b4cb-477f-b786-61c334f9b059"

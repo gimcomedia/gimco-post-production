@@ -1,0 +1,3 @@
+#!/bin/sh
+# Same check sync.bat runs. Arabic output needs UTF-8, otherwise Python stops with an encoding error on Windows.
+PYTHONIOENCODING=utf-8 python tools/check_system.py || exit 1
