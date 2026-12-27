@@ -31,6 +31,7 @@
 | Captioneer | `<DOCS>\Captioneer` | Captions panel في بريمير من SRT |
 | فولدر شغل الموجرتات (مكتوب `Cluade`، وفيه `scripts` و`work` و`templates` و`reports`) | `<DOCS>\Cluade` | الوصفة اليدوية ([build-methods](../MOGRT/build-methods.md)) |
 | قياسات الحركة وصور الدليل (Motion Lab): أي رقم وصفة زي `84115dd0c6da-r01` فولدره أول 12 حرف منه (متحقق 2026-12-27) | `<DOCS>\Motion-Lab\inbox\<الدفعة>\<الفولدر>` | القيم اللي محتاجها مكتوبة في قسم الوصفة نفسه |
+| `blender_arabic_text.py`: عربي متصل وبالاتجاه الصح جوه بليندر، ثابت أو بيتكتب حرف حرف (اتجرب على 5.3 بخط Tahoma في 2026-12-27) | `<DOCS>\Motion-Lab\inbox\2026-12-27-saaswave\_tools\blender_arabic_text.py` | الجملة من افتر بخلفية شفافة على سطح في بليندر |
 | بريستات حركة الأيقونات (Mahmoud's Presets: scale وposition) | `<AE>\Presets\Mahmoud's Presets` (متسطبة؛ نسخة الديسكتوب اتشالت) | Scale/Position keyframes + Inertia |
 | بريستات Trend 2026 | `<AE>\Presets\Trend 2026` (متسطبة؛ نسخة الديسكتوب اتشالت) | الإكسبريشنز في [trend-2026-presets](trend-2026-presets.md) |
 | Presetify (بانل) | `<AE>\Scripts\ScriptUI Panels` | `loopOut("cycle")`، حفظ Preset يدوي |

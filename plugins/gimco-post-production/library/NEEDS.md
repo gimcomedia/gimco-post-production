@@ -308,3 +308,10 @@
 | شريط أو كارت يتمد بين إيدين المتكلم مع حركته | [glass-caption-text-behind](After-Effects/glass-caption-text-behind.md) (شريط يتمد بين إيدين) | ✓ Track Motion + Rectangle |
 | قايمة جلاس شفاف والإيد بتتكسر وراها | [glass-caption-text-behind](After-Effects/glass-caption-text-behind.md) (قايمة جلاس) | ✓ Displacement Map |
 | عقد أو فاتورة أو ورقة تتفرد قدام المتكلم وهو مبلور | [recipe-3d-text-camera-paper-reel](After-Effects/recipe-3d-text-camera-paper-reel.md) (القسم 7: ورقة تلف وتتفرد) | ✓ CC Cylinder |
+| ورك فلو بليندر مع افتر لإعلان تطبيق أو موقع أو متجر أونلاين | [recipe-ui-ad-blender-ae](After-Effects/recipe-ui-ad-blender-ae.md) (القسم 2: المراحل بالترتيب) | Blender + ✓ Native |
+| أنتقل من مشهد 2D لمشهد 3D من بليندر من غير ما القطع يبان | [recipe-ui-ad-blender-ae](After-Effects/recipe-ui-ad-blender-ae.md) (القسم 3) | ✓ قطع على قمة السرعة |
+| منتج يخرج من شاشة الكمبيوتر أو الموبايل وينزل في شنطة | [recipe-ui-ad-blender-ae](After-Effects/recipe-ui-ad-blender-ae.md) (المنتج يتشد من جوه الشاشة) | Blender: Child Of + Shape Key |
+| سكرين شوت موقع ينام ويقوم مكانه خانة بحث أو زرار 3D | [recipe-ui-ad-blender-ae](After-Effects/recipe-ui-ad-blender-ae.md) (صفحة الموقع تنام لورا) | Blender + ✓ Rotation X |
+| شاشة تحميل (لودينج) تطلع جوه كمبيوتر والكاميرا ترجع | [recipe-ui-ad-blender-ae](After-Effects/recipe-ui-ad-blender-ae.md) (شاشة تحميل 2D) | Blender: فيديو Emission |
+| كروت منتجات كتير تقفز تحت الماوس وتبهت رمادي / زحمة اختيارات | [recipe-ui-ad-blender-ae](After-Effects/recipe-ui-ad-blender-ae.md) (سلم كروت) | ✓ 3D Layers + Null |
+| العربي بيطلع معكوس أو مقطّع جوه بليندر | [recipe-ui-ad-blender-ae](After-Effects/recipe-ui-ad-blender-ae.md) (القسم 5) | سكربت `blender_arabic_text.py` |
