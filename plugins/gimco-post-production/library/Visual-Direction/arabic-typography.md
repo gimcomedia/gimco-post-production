@@ -49,7 +49,7 @@
 - **النوع دور، مش خط تالت:** الحد لسه خطين في الريل (القسم اللي تحت). Sans هو الأساسي في أغلب شغلنا، والنوع التاني (نسخ أو Script أو Display) هو الخاص.
 - **مرشحين عربي لكل نوع (غير متحقق إنهم متسطبين، ويتجربوا على جملة حقيقية قبل الاعتماد):**
   - نسخ: A Jannat LT و Harmattan من القايمة تحت. من برا القايمة ومجاني: Amiri، Noto Naskh Arabic.
-  - Script / كلمة خاصة: **Amira Typo (قرار المونتير 2026-11-10)**. بدايل لو الشكل مش مناسب لكلمة معينة: Aref Ruqaa (رقعة، مجاني). لسه ما اتحددش، ومش مغطّى بالقرار: ليبل بخط يد وتايتل كوفي مربّع (جدول «حركة» تحت).
+  - كلمة خاصة: **29LT Zarid Serif Black** (قرار 2026-12-27، «قرار المونتير» تحت). لو اللوك محتاج خطاطة فعلًا: Aref Ruqaa (رقعة، مجاني). لسه ما اتحددش: تايتل كوفي مربّع (جدول «حركة» تحت).
   - Display: Zain Mobile Swashes و The Year of The Camel من القايمة للزخرفة. مجاني: Rakkas و Lalezar (عناوين بوستر تقيلة)، Reem Kufi (كوفي).
 - **للعربي:**
   - Serif و Sans فرق لاتيني. المقابل بالوظيفة: نسخ = كتب ومقالات، Sans حديث = كابشن و UI.
@@ -139,7 +139,7 @@
 | رقم أو كلمة ضخمة (هوك، قفلة كلمات) | SF UI Display Black (ALL CAPS)، أو Metropolis Black | أتقل وزن في نفس العيلة. لو محتاج أتقل: Brando Arabic Black أو Almarai ExtraBold أو Cairo Black كبديل للعيلة في الدور ده |
 | سطر Thin بحروف متباعدة | Metropolis Thin بـ Tracking واسع | ما يتنقلش زي ما هو (التتبع بيقطع الوصل). المقابل: وزن Light وحجم أصغر، أو كشيدة لو الكلمة تستحمل |
 | كلمة مايلة جوه جملة | Bold Italic أو Regular Italic | مفيش Italic: وزن أو لون أو Opacity مختلف |
-| الكلمة الخاصة بخط Display Serif أو Script، والرقم الضخم، وعلامات التنصيص، والليبلز الصغيرة | Savala. بدايل مذكورة: Playfair Display، Bodoni، Didot، Libre Baskerville، Garamond | **Amira Typo (قرار المونتير 2026-11-10).** بدايل لو الكلمة مش مناسبة له: المرشحين A Jannat LT و Harmattan (نسخ) أو Aref Ruqaa (رقعة)، ويتجربوا على جملة حقيقية قبل الاعتماد |
+| الكلمة الخاصة بخط Display Serif أو Script، والرقم الضخم، وعلامات التنصيص، والليبلز الصغيرة | Savala. بدايل مذكورة: Playfair Display، Bodoni، Didot، Libre Baskerville، Garamond | **29LT Zarid Serif Black** (قرار المونتير 2026-12-27). البديل: Thmanyah Serif Display Black |
 
 - **خطين بالكتير:** يا عيلة واحدة بوزنين أو تلاتة (النسخة النضيفة)، يا العيلة + خط خاص واحد (نسخة المجلة). الوزن التقيل البديل بيتحسب خط تاني.
 - **مفيش Title Case ولا ALL CAPS ولا حرف أول كبير ولا Italic في العربي:** الفرق بين السطرين من الوزن (Light قصاد Bold أو Black، مش Regular قصاد Medium) والحجم (80 قصاد 60، أو Scale 140% وأكتر للكلمة الخاصة) واللون والجلو.
@@ -157,10 +157,10 @@
 | الدور | اللاتيني في المصدر | المقابل العربي |
 |---|---|---|
 | الكابشن الأساسي (تقيل، أبيض) | Montserrat ExtraBold، ALL CAPS | Thmanyah Sans Bold. البديل: Almarai ExtraBold أو IBM Plex Sans Arabic Bold |
-| الكلمة الخاصة والتايتل (أتقل درجة، أكبر، وعليها لون ولمعة وجلو) | Montserrat Black | أتقل وزن في نفس العيلة (Thmanyah Sans Black لو متسطب: غير متحقق). لو مفيش: Brando Arabic Black أو Cairo Black كبديل للعيلة في الدور ده |
+| الكلمة الخاصة والتايتل (أتقل درجة، أكبر، وعليها لون ولمعة وجلو) | Montserrat Black | أتقل وزن في نفس العيلة (Thmanyah Sans Black، متسطب). البديل: Cairo Black |
 | نص الـ UI والليبلز | Montserrat Thin على لوحة الستايل؛ و SF UI Display Regular و Medium في البناء | SF Arabic. البديل: IBM Plex Sans Arabic Regular |
 | سطر تاني مايل في التايتل | نفس الخط Italic | مفيش Italic: وزن أو لون مختلف |
-| ليبل بخط يد على دياجرام | خط Marker | **لسه ما اتحددش، مش مغطّى بالقرار.** خط عربي بخط يد؛ مفيش واحد متجرب في القايمة |
+| ليبل بخط يد على دياجرام | خط Marker | **KA Hand Naskh V2**، أو HAYA Black لو اللوك فيه لعب |
 | تايتل بخط «تك» مربّع | Display مربّع | **لسه ما اتحددش، مش مغطّى بالقرار.** خط عرض عربي هندسي تقيل (كوفي مربّع) لو اللوك محتاجه |
 
 - **الفرق بين الوزنين صغير عن قصد** (ExtraBold و Black)، وده غير قاعدة التباين في [layout-principles](layout-principles.md). اللي بيفرّق الكلمة الخاصة هنا **الحجم (143% قصاد 120%) واللون واللمعة والجلو،** مش الوزن لوحده. لو الخط العربي مفيهوش أتقل من Bold: نفس الوزن للاتنين والفرق من الباقي.
@@ -175,19 +175,53 @@
 - **واجهات التطبيقات بالعربي معكوسة** (سهم الرجوع والصورة يمين، زرار الإرسال شمال، والتوجل والبارات من اليمين للشمال). يا واجهة عربي معكوسة كلها، يا واجهة إنجليزي زي ما الجمهور بيستخدم التطبيق: قرار واحد للريل.
 - **الأرقام:** غربي في الأغلب في واجهات السوشيال؛ نوع واحد في الريل.
 
-## قرار المونتير: خطوطه المفضلة (2026-11-10)
-- **خط الكلمة الخاصة بالعربي (دور الـ Display Serif / Script): Amira Typo.** ده بيقفل خانة «يتحدد» في الجداول اللي فوق وفي الوصفات (المجلة، السينمائي).
-- **الخطوط المفضلة عنده (يتختار منها الأول قبل أي خط تاني):** 29LT Zawi، Circe Rounded، Degular، DM Serif Display، HT Roznameh.
-- **باقي الخطوط المتسطبة عنده:** Inter، Lyon Arabic Display، Montserrat، Thmanyah Sans، Thmanyah Serif Display، Thmanyah Serif Text، Amira Typo، Brando Arabic، DARK، DIN Next LT Arabic، Expo Arabic HAYA، Hayyakum Allah، KA Hand Naskh V2، Milan Display، Milan Display Swashes، Narjis، Omnia Serif، Palestine، Ping AR + LT، PP Neue Montreal Arabic، SA Hazm، Tajarib Typeface، The Year of Handicrafts، The Year of The Camel، TS Hikayat، Zain PC V2.
-- **جدول الأدوار (C4):** الدور ← أول اختيار ← البديل. الخطوط المفضلة الخمسة فوق الأول؛ المونتير لسه ما حدّدش أنهي منها عربي، فاختار بالتجربة على جملة عربي حقيقية ولا تخمّن.
+## قرار المونتير: خطوطه المفضلة (2026-11-10، واتعدّل 2026-12-27)
+- **خط الكلمة الخاصة: 29LT Zarid Serif Black** (اختيار المونتير بنفسه 2026-12-27، بدل Amira Typo). ده خطه من عيلة 29LT. فيه عربي ولاتيني وأرقام هندي وغربي وكل العلامات. البديل: Thmanyah Serif Display Black.
+  - **خط متغير (Variable):** ملف واحد `29LTZaridSerifVF`، ووزنه الافتراضي **Thin**. لازم تختار Black (أو Bold) بإيدك، والسكربت اللي يكتب الاسم بس هيطلّعه رفيع.
+  - **في الكود:** `29LT Zarid Serif VF` بوزن 900 أو 700. وزن 600 في Chrome بيطلع تخين مزيف. ما اتجربش في افتر ولا بريمير لسه: أول مرة، اتأكد إن الوزن طلع صح في الرندر والموجرت.
+- **الخطوط المفضلة عنده (يتختار منها الأول قبل أي خط تاني):** 29LT Zarid Serif، Milan Display (العادي وSwashes، بيحبه جدًا)، Narjis، Zain PC V2، Hayyakum Allah، KA Hand Naskh V2، HAYA، 29LT Zawi، HT Roznameh. ولاتيني: Circe Rounded، Degular، DM Serif Display.
+- **باقي الخطوط المتسطبة عنده:** Inter، Lyon Arabic Display، Montserrat، Thmanyah Sans، Thmanyah Serif Display، Thmanyah Serif Text، Brando Arabic (وزن Text بس)، DARK، DIN Next LT Arabic، Expo Arabic، Omnia Serif، Palestine، Ping AR + LT، PP Neue Montreal Arabic، SA Hazm، Tajarib Typeface، The Year of Handicrafts، The Year of The Camel، TS Hikayat.
+- **جدول الأدوار (C4):** الدور ← أول اختيار ← البديل. اللي مش متسطب من المفضلة دلوقتي: Degular بس.
 
 | الدور | أول اختيار | البديل |
 |---|---|---|
-| الكلمة الخاصة (Display Serif / Script) | **Amira Typo** (قرار) | A Jannat LT / Harmattan / Aref Ruqaa |
-| كابشن عادي (الرفيع للوك الإيديتوريال بس، بشروطه فوق) | اختار من خطوطه المفضلة الأول (القايمة تحت) | Thmanyah Sans Bold بحجم أصغر، ثم IBM Plex Sans Arabic SemiBold |
-| كابشن تقيل / كلمة ضربة | اختار من خطوطه المفضلة الأول (القايمة تحت) | Thmanyah Sans Bold، أو Brando Arabic Black، أو Almarai ExtraBold |
-| نص UI (كروت وتطبيقات) | اختار من خطوطه المفضلة الأول (القايمة تحت) | Thmanyah Sans أو IBM Plex Sans Arabic |
-| الأرقام الضخمة | اختار من خطوطه المفضلة الأول (القايمة تحت) | Thmanyah Sans Black، أو نفس خط الكابشن بأتقل وزن |
+| الكلمة الخاصة (Display Serif / Script) | **29LT Zarid Serif Black** (قرار) | Thmanyah Serif Display Black |
+| كابشن عادي (الرفيع للوك الإيديتوريال بس، بشروطه فوق) | Thmanyah Sans Bold | IBM Plex Sans Arabic SemiBold |
+| كابشن تقيل / كلمة ضربة | Thmanyah Sans Black | Cairo Black |
+| نص UI (كروت وتطبيقات) | IBM Plex Sans Arabic، وSF Arabic لواجهة تطبيق حقيقي | Thmanyah Sans |
+| الأرقام الضخمة | Thmanyah Sans Black | Cairo Black |
 
-بقية الجداول فوق (Thmanyah Sans / IBM Plex / Almarai / Cairo) تتقري كـ «البديل» لحد ما المونتير يحدد خطوطه العربي من المفضلة.
+الجدول ده بيكسب على أي جدول فوق. Almarai وBrando Black مذكورين فوق ومش متسطبين دلوقتي (اتفحص 2026-12-27): استخدم البديل اللي هنا.
+
+### الكلمة الخاصة حسب المود (خطوط المونتير، 2026-12-27)
+الافتراضي 29LT Zarid Serif Black. لو اللوك ليه مود واضح، اختار من هنا. **خط خاص واحد في الريل**، والأساسي يفضل Thmanyah Sans.
+
+| الخط | المود | خد بالك |
+|---|---|---|
+| **Milan Display Swashes** Black | كلمة بطلة، هوك، عنوان فخم. المدّة بتطلع في آخر الكلمة (ت، ك) | كلمة أو اتنين وفراغ على الشمال للمدّة. مدّة واحدة في السطر |
+| **Milan Display** Black | نفس الروح من غير مدّة: عنوان كامل أو مساحة ضيقة | وزن واحد |
+| **Narjis** | بوستر، تراث، طابع خطاطة تقيل | وزن واحد، ومفيهوش إنجليزي ولا ٪ ولا «»، والأرقام بتطلع هندي دايمًا |
+| **Zain PC V2** | عنوان تقيل ناعم وودود | مفيهوش إنجليزي ولا أرقام غربي. ممنوع لعميل اتصالات |
+| **Hayyakum Allah** Bold | ترحيب، ضيافة، عنوان ودود. أسهلهم قراية | 4 أوزان وفيه كل العلامات واللاتيني |
+| **KA Hand Naskh V2** | خط إيد هادي: رسالة، توقيع، ليبل بسهم على منتج | رفيع ووزن واحد: كبّره وحطه على خلفية هادية، مش كابشن. مفيهوش إنجليزي |
+| **HAYA** Black أو ExtraBold | خط إيد فيه لعب: أطفال، يوميات، كوميدي | SemiBold وأقل رفيع جدًا. النقطتين بيتكتبوا شرطة، فاتأكد إن الكلمة بتتقري |
+
+- المود اقتراح بعد رندر، وما اتجربوش في افتر لسه.
+- الرقم أو الاسم الإنجليزي جنب خط ناقص يتكتب بـ Thmanyah Sans في لاير لوحده.
+
+### تركيبات عربي وإنجليزي (2026-12-27)
+كلها متسطبة واترندرت على جملة حقيقية. خط هوية العميل بيكسب على الجدول ده دايمًا.
+
+| الاستخدام | العربي | الإنجليزي |
+|---|---|---|
+| الأساسي والكابشن | Thmanyah Sans Bold | Satoshi Bold أو Inter |
+| طبي | IBM Plex Sans Arabic SemiBold | اللاتيني اللي جواه |
+| تقني وأجهزة | DIN Next LT Arabic Bold | اللاتيني اللي جواه |
+| فخم وتجميل | Thmanyah Serif Display Bold | Playfair Display، أو Cormorant للأهدى |
+| إنفوجرافيك وأرقام | 29LT Bukra Bold | Inter Bold |
+| إيديتوريال | 29LT Zarid Serif Bold | DM Serif Display |
+
+- **في الكود** اكتب `Cormorant` مش `Cormorant Garamond`: الاسم التاني Chrome ما بيلاقيهوش وبينزل على خط تاني من غير تحذير.
+- **GE SS Two** مفيهوش لاتيني: لازم معاه خط إنجليزي، ويتستخدم لو هوية العميل عليه.
+- **Zain** من مفضلة المونتير للكلمة الخاصة والعناوين. الاسم مرتبط بشركة زين للاتصالات، فممنوع لعميل اتصالات.
 - لما وصفة تقول خط لاتيني (Montserrat، Inter، Gibson، Metropolis، Coolvetica): الأول شوف لو موجود في القايمة دي (Montserrat و Inter موجودين)، وللعربي اختار من الخطوط العربية فوق بنفس الدور.

@@ -4,7 +4,7 @@ import "@fontsource/noto-sans-arabic/800.css";
 import "@fontsource/noto-sans-arabic/900.css";
 import { HOUSE } from "./config";
 
-// الرندر بيستنى الخطوط قبل أول فريم. خطوط ويندوز المتسطبة (Thmanyah Sans، Amira Typo)
+// الرندر بيستنى الخطوط قبل أول فريم. خطوط ويندوز المتسطبة (Thmanyah Sans، 29LT Zarid Serif VF)
 // بيشوفها Chrome بالاسم؛ ولو مش موجودة بينزل على Noto Sans Arabic.
 // خط مش متسطب وعايزه يتشال مع المشروع: حطه في public/fonts واستخدم loadFont من @remotion/fonts.
 const handle = delayRender("House fonts");

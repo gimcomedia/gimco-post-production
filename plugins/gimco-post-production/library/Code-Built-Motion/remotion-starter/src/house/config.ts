@@ -10,7 +10,7 @@ export const HOUSE = {
   fonts: {
     // اسم الخط زي ما هو متسطب على الجهاز (Chrome بيشوف خطوط ويندوز المتسطبة)
     main: "Thmanyah Sans",
-    special: "Amira Typo",
+    special: "29LT Zarid Serif VF",
     // بديل مجاني لو الخط مش موجود على الجهاز اللي بيرندر
     fallback: "Noto Sans Arabic",
   },

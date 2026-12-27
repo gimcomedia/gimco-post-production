@@ -21,7 +21,7 @@ const Word: React.FC<{ c: HouseCaption; fontSize: number }> = ({ c, fontSize }) 
           extrapolateRight: "clamp",
         }),
         fontFamily: fontStack(c.special ? HOUSE.fonts.special : HOUSE.fonts.main),
-        fontWeight: 800,
+        fontWeight: c.special ? 900 : 800,
         fontSize: c.special ? fontSize * 1.25 : fontSize,
         color: c.special ? HOUSE.accent : HOUSE.text,
         // العربي: من غير letter-spacing ولا italic، والـ ligatures شغالة

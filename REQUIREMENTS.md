@@ -81,10 +81,10 @@ Twitch (بداله S_Shake وBCC Jitter)، Text Exploder (لاير لكل كلم
 | باك SFX الشورت السينمائي (25 ملف) | أمبيانس وwhooshes وhits | `<ASSETS>\Ultimate-Editors-2.0` |
 
 ## 5. الخطوط
-- **الأساسي:** Thmanyah Sans (العربي الأساسي، ومعاه Thmanyah Serif Display وThmanyah Serif Text)، وAmira Typo (الكلمة الخاصة). الموجرتات محتاجة الاتنين.
+- **الأساسي:** Thmanyah Sans (العربي الأساسي، ومعاه Thmanyah Serif Display وThmanyah Serif Text). الكلمة الخاصة بـ 29LT Zarid Serif Black. موجرتات Highlighter القديمة لسه محتاجة Amira Typo لحد ما تتصدّر تاني.
 - **UI ولاتيني:** SF Pro وSF Arabic (ستايل Apple وشاشات التطبيقات)، Montserrat، Inter.
 - **بدايل مجانية لو مفيش:** IBM Plex Sans Arabic، Cairo، Almarai، Noto Naskh Arabic (كلهم على Google Fonts).
-- **مذكورة في وصفات بعينها:** Expo Arabic، DIN Next LT Arabic، Lyon Arabic Display، Ping AR + LT، PP Neue Montreal Arabic، Zain Mobile Swashes، The Year of The Camel، Degular، Circe Rounded، DM Serif Display، 29LT Zawi، HT Roznameh، Helvetica Bold، Roboto وShadows Into Light وGabarito وFjalla One (Google Fonts)، Rakkas وLalezar وReem Kufi (مجانية)، Raman-Bold (جوه عنصر من SaveObjects).
+- **مذكورة في وصفات بعينها:** Expo Arabic، DIN Next LT Arabic، Lyon Arabic Display، Ping AR + LT، PP Neue Montreal Arabic، Zain Mobile Swashes، The Year of The Camel، Degular، Circe Rounded، DM Serif Display، 29LT Zawi، HT Roznameh، Milan Display وMilan Display Swashes، Narjis، Zain PC V2، Hayyakum Allah، KA Hand Naskh V2، HAYA، Helvetica Bold، Roboto وShadows Into Light وGabarito وFjalla One (Google Fonts)، Rakkas وLalezar وReem Kufi (مجانية)، Raman-Bold (جوه عنصر من SaveObjects).
 - **من كورس ومش متأكدين إنها متسطبة:** Coolvetica، Edwardian Script ITC.
 - **القاعدة:** الخطوط تقيلة وعريضة وواضحة، مفيش أوزان رفيعة.
 

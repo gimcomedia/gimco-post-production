@@ -96,7 +96,7 @@
 ## 8) الأحمر والعربي
 - **الحروف:** الدوامة والنص على مسار ينفعوا بالعربي بشرط **لاير لكل كلمة**. ممنوع animators على الحرف، وممنوع Create Shapes from Text مع نزول حرف حرف على النص العربي المتصل (الوصلات هتتفك): انزل بالكلمة كلها. كلمة معكوسة (Rotation 180°) أو مقلوبة ينفع لكلمة معزولة بس.
 - **المسار:** Path Options > Mask بيمشي مع العربي لاير لاير؛ اتأكد من اتجاه القراءة (من اليمين) وحرّك البداية (First Margin) بعد ما تقلب الاتجاه.
-- **الخطوط:** Gilmer وCentury Gothic لاتينية بس؛ خط عربي تقيل بدالهم من خطوطه المفضلة (Amira Typo للكلمة الخاصة، والبديل Thmanyah Sans: [arabic-typography](../Visual-Direction/arabic-typography.md)). لا Tracking ولا Uppercase.
+- **الخطوط:** Gilmer وCentury Gothic لاتينية بس؛ خط عربي تقيل بدالهم من خطوطه المفضلة (29LT Zarid Serif Black للكلمة الخاصة، والبديل Thmanyah Sans: [arabic-typography](../Visual-Direction/arabic-typography.md)). لا Tracking ولا Uppercase.
 - **الدوامة بالعربي:** ترتيب الكلمات والدوران من اليمين لليسار. ابدأ بالكلمة الأولى من اليمين.
 
 ## 9) البدائل Native
