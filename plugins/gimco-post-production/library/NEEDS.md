@@ -30,7 +30,10 @@
 | رقم أو نسبة بتعد | [sentence-to-technique](Visual-Direction/sentence-to-technique.md) · [vahid-graph-library](Tools-and-Presets/vahid-graph-library.md) · [saveobjects-library](Tools-and-Presets/saveobjects-library.md) | ✓ Slider + إكسبريشن |
 | ليستة أو خطوات | [sentence-to-technique](Visual-Direction/sentence-to-technique.md) · [saveobjects-library](Tools-and-Presets/saveobjects-library.md) | ✓ |
 | كارت يتمدد مع النص العربي | [rhythm-easing-expressions](After-Effects/rhythm-easing-expressions.md) (كارت بيكبر مع النص) · [vahid-graph-library](Tools-and-Presets/vahid-graph-library.md) (sourceRectAtTime) · [rules-identity-controls](MOGRT/rules-identity-controls.md) | ✓ |
+| صندوق أو شريط يتفتح من اليمين والكلام يطلع عليه كلمة كلمة / بوكس كابشن بيكبر مع الجملة | [caption-and-reel-recipes](After-Effects/caption-and-reel-recipes.md) (s03: صندوق يكبر من اليمين) | ✓ Rectangle + sourceRectAtTime |
 | نص ورا شخص | [glass-caption-text-behind](After-Effects/glass-caption-text-behind.md) · [caption-and-reel-recipes](After-Effects/caption-and-reel-recipes.md) (شيب ورا الشخص) | ✓ Roto Brush |
+| كلمة طويلة ممطوطة (كشيدة) تطلع من ورا الراس وتتفتح على الجنبين | [glass-caption-text-behind](After-Effects/glass-caption-text-behind.md) (كلمة ممطوطة) | ✓ Text + Mask + Roto Brush |
+| الكاميرا ترجع لورا من لقطة قريبة وتكشف المكان وكلمة كبيرة ورا المتكلم / هوك يبدأ قريب ويفتح | [camera-3d](After-Effects/camera-3d.md) (الكاميرا ترجع من لقطة قريبة) | ✓ Precomp + Null + Roto Brush |
 | كابشن عربي على الفيديو | [on-video-captions](Premiere/on-video-captions.md) · [caption-and-reel-recipes](After-Effects/caption-and-reel-recipes.md) · [arabic-typography](Visual-Direction/arabic-typography.md) | ✓ SRT + Captions panel |
 | تفريغ عربي للكلام | [polite-after-pro](Tools-and-Presets/polite-after-pro.md) (Subtitles) | Whisper محلي |
 | كابشن بباليتة لون | [color-system](Visual-Direction/color-system.md) · [glass-caption-text-behind](After-Effects/glass-caption-text-behind.md) | ✓ |
@@ -45,6 +48,7 @@
 | لوجو موشن قابل للتعديل | [logo-animation-native](After-Effects/logo-animation-native.md) · [jsx-editable-builds](After-Effects/jsx-editable-builds.md) · [morphing](After-Effects/morphing.md) · [rhythm-easing-expressions](After-Effects/rhythm-easing-expressions.md) | ✓ |
 | لوجو موشن مولّد بالكامل | [brand-motion-flow](Generation/brand-motion-flow.md) · [generation-approval-brief](Templates-and-Checklists/generation-approval-brief.md) | — |
 | حركة كاميرا 3D وعمق | [camera-3d](After-Effects/camera-3d.md) | ✓ |
+| أشرح 3 خطوات أو أسباب على لوحة واحدة والكاميرا تطير من محطة لمحطة | [camera-3d](After-Effects/camera-3d.md) (الكاميرا تطير بين محطات) · [recipe-app-ui-scene-3d-canvas](After-Effects/recipe-app-ui-scene-3d-canvas.md) (القسم 7) | ✓ Precomp + Null |
 | شكل يتحول لشكل | [morphing](After-Effects/morphing.md) | ✓ Shape Path |
 | أيقونات أو كروت بتتجمع وتخبط في لوجو / عنصر واحد | [morphing](After-Effects/morphing.md) (Morpho · Super Morphing) | ✓ Position منحني + Overshoot على الهدف |
 | مربعات بكسل منوّرة / ريترو / جيمنج / خط بيتحوّل مربعات | [recipe-studio-thread-pixel-cards](After-Effects/recipe-studio-thread-pixel-cards.md) (مربعات بكسل منوّرة على مسار) · [recipe-click-effects](After-Effects/recipe-click-effects.md) (كشف مربعات بكسل) | ✓ Mosaic + Glow |
