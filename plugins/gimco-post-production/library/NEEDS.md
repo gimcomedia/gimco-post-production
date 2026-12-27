@@ -298,3 +298,13 @@
 | شورت سينمائي 35 ثانية من الصفر للصوت: الترتيب والزمن وبلور البداية وEQ المزيكا | [recipe-cinematic-broll-short](Premiere/recipe-cinematic-broll-short.md) (القسم 19) | ✓ Native |
 | تفكيك أنيميشن فيرال: حركة سريع-بطيء، دخول سطر ببلور، تظليل بـ Linear Wipe، تكستشر ورق وظل مرمي، Posterize Time | [recipe-minimal-ui-and-realtime-builds](After-Effects/recipe-minimal-ui-and-realtime-builds.md) (القسم 5) · [rhythm-easing-expressions](After-Effects/rhythm-easing-expressions.md) | ✓ Native |
 | افتر بيقول «may cause After Effects to crash» لبلجن Animation Composer | [plugins-by-need](Tools-and-Presets/plugins-by-need.md) (أدوات تسجيلات الشغل الحقيقي) | ✓ بريستات الحركة |
+| كشف السعر: السعر يعد من صفر ويقف على الرقم / سعر العرض بعداد | [recipe-product-linked-cards](After-Effects/recipe-product-linked-cards.md) (السعر يعد) | ✓ إكسبريشن Source Text |
+| تيكيت أو بطاقة سعر تنط لحظة ما المنتج يفتح | [recipe-product-linked-cards](After-Effects/recipe-product-linked-cards.md) (تيكيت السعر) | ✓ Scale + Null |
+| أحرّك صورة منتج واحدة كأنها كاميرا 3D / علبتين قدام وورا | [recipe-product-linked-cards](After-Effects/recipe-product-linked-cards.md) (علبتين بعمقين) | ✓ Position + Camera Lens Blur |
+| دخول منتج بلفة وتكبير | [recipe-product-linked-cards](After-Effects/recipe-product-linked-cards.md) (المنتج يلف) | ✓ Rotation + Scale |
+| كلمة مكتوبة على سطح المنتج أو العربية وماشية معاه بالتراك | [recipe-product-linked-cards](After-Effects/recipe-product-linked-cards.md) (كلمة على سطح المنتج) | ✓ Mocha AE + Corner Pin |
+| لون البراند يغمر الخلفية ويسيب المنتج قبل القطع | [recipe-product-linked-cards](After-Effects/recipe-product-linked-cards.md) (لون البراند) | ✓ Roto Brush + Turbulent Displace |
+| كارت قبل وبعد مطبوع ماسكاه إيد | [recipe-product-linked-cards](After-Effects/recipe-product-linked-cards.md) (كارت قبل وبعد) | ✓ Precomp + Null |
+| شريط أو كارت يتمد بين إيدين المتكلم مع حركته | [glass-caption-text-behind](After-Effects/glass-caption-text-behind.md) (شريط يتمد بين إيدين) | ✓ Track Motion + Rectangle |
+| قايمة جلاس شفاف والإيد بتتكسر وراها | [glass-caption-text-behind](After-Effects/glass-caption-text-behind.md) (قايمة جلاس) | ✓ Displacement Map |
+| عقد أو فاتورة أو ورقة تتفرد قدام المتكلم وهو مبلور | [recipe-3d-text-camera-paper-reel](After-Effects/recipe-3d-text-camera-paper-reel.md) (القسم 7: ورقة تلف وتتفرد) | ✓ CC Cylinder |
